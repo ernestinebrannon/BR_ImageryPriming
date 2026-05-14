@@ -1,0 +1,17 @@
+---
+project:
+  title: "My Project"
+  output-dir: reports
+format:
+  html:
+    theme: - lumen
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    self-contained: true
+    code-tools: true
+    body-width: 1000px
+    margin-width: 300px
+    sidebar-width: 300px
+    highlight-style: github
+---
